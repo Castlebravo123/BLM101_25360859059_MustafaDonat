@@ -26,7 +26,7 @@ while True:
     elif islem == "3":
         metin_2 = input("Şifreli metni giriniz:")
         anahtar_2 = int(input("sayisal anahtar giriniz:"))
-        sifreli_metin = sezar_sifreleme(metin_2, anahtar_2)# burda izlediğim örnekler, kaynaklar ve yapay zeka anahtarın önüne - koyuyor ama ben koymadım onun yerine kendim denerken anahtarı eksi değerler alabilir diye düşündüm ve negatif değerler girdim bu şekilde de çalıştı. yani şifreyi çözerken eğer geri gitmek isterseniz önüne - koyun.
+        sifreli_metin = sezar_sifreleme(metin_2,-anahtar_2)# burda izlediğim örnekler, kaynaklar ve yapay zeka anahtarın önüne - koyuyor bu sayede şifreli metin çözülüyor.
         print("Çözülmüş Metin:", sifreli_metin)
     else:
         print("Geçersiz İşlem")
